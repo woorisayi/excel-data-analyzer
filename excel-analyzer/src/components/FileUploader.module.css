@@ -1,0 +1,54 @@
+.wrapper {
+  width: 100%;
+}
+
+.dropzone {
+  border: 2px dashed #adb5bd;
+  border-radius: 8px;
+  padding: 40px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+  background-color: #f8f9fa;
+}
+
+.dropzone:hover,
+.dropzone:focus {
+  border-color: #4263eb;
+  background-color: #edf2ff;
+  outline: none;
+}
+
+.dragging {
+  border-color: #4263eb;
+  background-color: #edf2ff;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.primary {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: #343a40;
+  font-weight: 500;
+}
+
+.secondary {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #868e96;
+}
+
+.status {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4263eb;
+}
+
+.error {
+  margin-top: 10px;
+  font-size: 0.875rem;
+  color: #e03131;
+}
